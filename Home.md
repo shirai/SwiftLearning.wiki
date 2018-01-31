@@ -1,6 +1,6 @@
 
 - [はじめに](https://github.com/shirai/SwiftLearning/wiki/はじめに)
-- [iOSアプリ開発の前提知識習得]](https://github.com/shirai/SwiftLearning/wiki/iOSアプリ開発の前提知識習得)
+- [iOSアプリ開発の前提知識習得](https://github.com/shirai/SwiftLearning/wiki/iOSアプリ開発の前提知識習得)
 	- [Hello Playground](https://github.com/shirai/SwiftLearning/wiki/Hello-Playground)
 
 ★リンク書く
