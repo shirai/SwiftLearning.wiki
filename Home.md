@@ -33,11 +33,15 @@
  	　※「とりあえず簡単なアプリを作り始めることができる状態になる」のが本項の目的なので、
  	　　フレームワークの仕様や言語の仕様については、この段階では深いところまでは触れません。</pre>
 	
-ここまで一通り着手して、 **「新しい技術要素を学ぶとき、コードを書いて実際に動かしながら学習できる」** 状態になっている想定。  
+ここまで一通り着手して、  
+　 **「新しい技術要素を学ぶとき、コードを書いて実際に動かしながら学習できる」**   
+という状態になっている想定。  
+
 以降の「iOS Training」を進める際、ページの流し読みだけで終わらせず、実際にサンプルを作ってみながら学習していくこと。  
 　※読んだだけだと「知っている」だけでその技術を「使える」とは言えない。  
-　　到達するべき姿は「知っていて使える人」なので、playgroundなり簡単なprojectを作成して実際に動かして使えるようになること  
-　　→ ここで流し見して済ませると後の項目「課題」部分で苦労します
+　　到達するべき姿は「知っていて使える人」なので、  
+　　playgroundなり簡単なprojectを作成して実際に動かして使えるようになること  
+　　　　→ ここで流し見して済ませると後の項目「課題」部分で苦労します
 
 - 学習資料
 	<pre>
@@ -50,9 +54,34 @@
 	- [id型](id型)
 	- [変数](変数)
 	- [ARC](ARC)
-	- [](./)
-	- [](./)
-	- [](./)
+	- [NSObject](NSObject)
+	- [プリプロセッサ](プリプロセッサ)
+	- [カテゴリ](カテゴリ)
+	- [プロトコル](プロトコル)
+	- [ブロックオブジェクト](ブロックオブジェクト)
+	- [通知センター](通知センター)
+	- [例外とエラー](例外とエラー)
+	- [マルチスレッド](マルチスレッド)
+	- UIKit
+		- [UICollectionView](UICollectionView)
+		- [UIViewController](UIViewController)
+		- [UINavigationController](UINavigationController)
+		- [StoryBoard](StoryBoard)
+		- [UITableView](UITableView)
+		- [UITableViewCell](UITableViewCell)
+		- [UITabBarController](UITabBarController)
+		- [UIPickerView](UIPickerView)
+		- [UIGestureRecognizer](UIGestureRecognizer)
+		- []()
+	- 永続化
+		- [SQLite](SQLite)
+		- [CoreData](CoreData)
+		- [キーチェーン](キーチェーン)
+		- [UserDefaults](UserDefaults)
+		- []()
+	- [AppDelegate](AppDelegate)
+	- []()
+	- []()
 - [課題](./)
 	<pre>
 	ここまでで学習した学習項目を活用した課題アプリを作成します。  
