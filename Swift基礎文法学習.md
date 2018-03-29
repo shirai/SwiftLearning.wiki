@@ -1,6 +1,6 @@
 # 目的
 
-- iOSアプリを作るためにはSwift or Objective-cを理解し利用できる必要があるため
+- iOSアプリを作るためにはまず「プログラミング言語（Swift or Objective-c）を理解し利用できる」必要があるため
 
 # ゴール
 
